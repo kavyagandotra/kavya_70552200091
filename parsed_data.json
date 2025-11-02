@@ -1,0 +1,42 @@
+[
+    {
+        "File": "amex_statement.pdf",
+        "Bank": "American Express",
+        "Card_Last4": "XXXX-7890",
+        "Statement_Period": "01 Oct 2024 to 31 Oct 2024",
+        "Payment_Due_Date": "18 Nov 2024",
+        "Total_Amount_Due": "Not Found"
+    },
+    {
+        "File": "icici_statement.pdf",
+        "Bank": "ICICI Bank",
+        "Card_Last4": "XXXX-5678",
+        "Statement_Period": "01 Oct 2024 to 31 Oct 2024",
+        "Payment_Due_Date": "14 Nov 2024",
+        "Total_Amount_Due": "Not Found"
+    },
+    {
+        "File": "sbi_statement.pdf",
+        "Bank": "SBI Card",
+        "Card_Last4": "XXXX-9012",
+        "Statement_Period": "01 Oct 2024 to 31 Oct 2024",
+        "Payment_Due_Date": "16 Nov 2024",
+        "Total_Amount_Due": "Not Found"
+    },
+    {
+        "File": "axis_statement.pdf",
+        "Bank": "Axis Bank",
+        "Card_Last4": "XXXX-3456",
+        "Statement_Period": "01 Oct 2024 to 31 Oct 2024",
+        "Payment_Due_Date": "13 Nov 2024",
+        "Total_Amount_Due": "Not Found"
+    },
+    {
+        "File": "hdfc_statement.pdf",
+        "Bank": "HDFC Bank",
+        "Card_Last4": "XXXX-1234",
+        "Statement_Period": "01 Oct 2024 to 31 Oct 2024",
+        "Payment_Due_Date": "15 Nov 2024",
+        "Total_Amount_Due": "Not Found"
+    }
+]
